@@ -1,0 +1,1 @@
+{"name":"foodie-corner","private":true,"scripts":{"build":"tailwindcss -i theme.css -o menu.css --minify","watch":"tailwindcss -i theme.css -o menu.css --watch"},"devDependencies":{"tailwindcss":"4.1.13","@tailwindcss/cli":"4.1.13"}}

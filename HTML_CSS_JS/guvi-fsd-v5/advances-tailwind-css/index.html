@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Advanced Tailwind CSS</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #15803d;
+
+        --color-secondary: #ef8557;
+
+        --color-page: #eae6de;
+
+        --color-ink: #222222;
+
+        --font-brand: Arial, sans-serif;
+
+        --font-heading: Georgia, serif;
+
+        --radius-card: 16px;
+
+        --radius-button: 8px;
+      }
+    </style>
+  </head>
+
+  <body class="bg-page p-10">
+    <h1 class="text-primary text-4xl font-heading">Foodie Corner</h1>
+
+    <button class="bg-primary text-white px-4 py-2 rounded-button">
+      Login
+    </button>
+
+    <div class="border-4 border-primary p-6 mt-4 rounded-card">
+      Welcome to Foodie Corner
+
+      <p class="font-brand text-lg">Delicious food delivered to your home.</p>
+    </div>
+  </body>
+</html>

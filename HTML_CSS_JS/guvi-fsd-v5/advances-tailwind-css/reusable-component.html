@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #15803d;
+
+        --color-secondary: #ef8557;
+
+        --color-page: #eae6de;
+
+        --color-ink: #222222;
+
+        --font-brand: Arial, sans-serif;
+
+        --font-heading: Georgia, serif;
+
+        --radius-card: 16px;
+
+        --radius-button: 8px;
+      }
+
+      @layer components {
+        .btn {
+          @apply px-6 py-3
+               rounded-lg
+               font-semibold
+               cursor-pointer;
+        }
+
+        .btn-primary {
+          @apply bg-primary text-white;
+        }
+
+        .btn-secondary {
+          @apply bg-secondary text-gray-900;
+        }
+
+        .btn-success {
+          @apply bg-green-700 text-white;
+        }
+
+        .btn-danger {
+          @apply bg-red-700 text-white;
+        }
+
+        .btn-outline {
+          @apply border-2 border-primary
+               text-primary;
+        }
+        .product-card {
+          @apply bg-white
+               rounded-card
+               shadow-md
+               p-6
+               flex
+               flex-col;
+        }
+
+        .product-title {
+          @apply text-xl
+               font-bold
+               text-primary
+               mt-4;
+        }
+
+        .product-description {
+          @apply text-gray-600
+               text-sm
+               mt-2;
+        }
+
+        .product-price {
+          @apply text-lg
+               font-bold
+               text-primary;
+        }
+        .badge {
+          @apply inline-block
+               px-3 py-1
+               text-sm
+               font-medium
+               rounded-full;
+        }
+
+        .badge-success {
+          @apply bg-green-100 text-green-800;
+        }
+
+        .badge-warning {
+          @apply bg-yellow-100 text-yellow-800;
+        }
+
+        .badge-error {
+          @apply bg-red-100 text-red-800;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="product-card">
+      <div class="text-7xl text-center">🍕</div>
+
+      <h2 class="product-title">Cheese Pizza</h2>
+
+      <p class="product-description">Freshly baked cheese pizza.</p>
+
+      <div class="flex justify-between items-center mt-5">
+        <span class="product-price"> ₹350 </span>
+
+        <button class="btn btn-primary">Order</button>
+      </div>
+    </article>
+    <span class="badge badge-success"> Delivered </span>
+
+    <span class="badge badge-warning"> Pending </span>
+
+    <span class="badge badge-error"> Cancelled </span>
+    <div class="flex flex-wrap gap-4">
+      <button class="btn btn-primary">Login</button>
+
+      <button class="btn btn-secondary">Register</button>
+
+      <button class="btn btn-success">Save</button>
+
+      <button
+        class="btn btn-danger hover:rotate-6 transition-transform duration-300"
+      >
+        Delete
+      </button>
+
+      <button class="btn btn-outline">Cancel</button>
+    </div>
+
+    <div
+      class="bg-white p-6 rounded-xl shadow-md hover:shadow-2xl hover:-translate-y-2 hover:rotate-6 transition-transform duration-300"
+    >
+      Cheese Pizza
+    </div>
+    <button
+      class="bg-primary text-white px-6 py-3 rounded-lg hover:scale-110 transition-transform duration-1000"
+    >
+      Move Mouse Here
+    </button>
+
+    <button
+      class="bg-primary text-white px-6 py-3 hover:scale-110 transition-transform duration-300 ease-in-out"
+    >
+      Order Now
+    </button>
+  </body>
+</html>

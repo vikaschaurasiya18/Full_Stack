@@ -1,0 +1,128 @@
+
+/* 1. Box sizing */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* 2. Page styling */
+
+body {
+    margin: 0;
+    background-color: #EAE6DE;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+
+/* 3. Header */
+
+.header {
+    background-color: #226192;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.header p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+
+/* 4. Section heading */
+
+.section-title {
+    text-align: center;
+    color: #226192;
+    font-size: 28px;
+    margin: 30px 0;
+}
+
+
+/* 5. Menu layout */
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+
+/* 6. Food card */
+
+.food-card {
+    background-color: white;
+    width: 250px;
+    max-width: 100%;
+    padding: 20px;
+    border: 1px solid #CCCCCC;
+    border-radius: 12px;
+    text-align: center;
+}
+
+
+/* 7. Food icon */
+
+.food-icon {
+    font-size: 70px;
+    padding: 15px;
+}
+
+
+/* 8. Food heading */
+
+.food-card h2 {
+    color: #226192;
+    font-size: 24px;
+}
+
+
+/* 9. Description */
+
+.description {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* 10. Price */
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #226192;
+}
+
+
+/* 11. Button */
+
+button {
+    background-color: #EF8557;
+    color: #222222;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* 12. Footer */
+
+footer {
+    background-color: #226192;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

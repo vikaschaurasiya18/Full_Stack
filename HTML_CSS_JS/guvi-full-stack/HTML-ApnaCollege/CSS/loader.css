@@ -1,0 +1,25 @@
+.loader {
+    height: 50px;
+    width: 50px;
+    /* background-color: rgb(224, 224, 224); */
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    border-radius: 50%;
+    border: 5px solid #F7FFF7;
+    border-top: 5px dotted #4ECDC4;
+}
+
+div{
+    animation: loaderAnime 1.4s ease 0s infinite normal;
+}
+
+@keyframes loaderAnime {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+    
+}

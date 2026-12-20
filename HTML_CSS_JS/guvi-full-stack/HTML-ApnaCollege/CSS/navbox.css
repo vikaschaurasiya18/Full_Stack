@@ -1,0 +1,80 @@
+#navbar{
+    background-color: pink;
+    display: flex;
+    justify-content: space-evenly;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+
+}
+#grid{
+    height: 600px;
+    width: 400px;
+    border: 2px solid aqua;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: chocolate;
+    border-radius: 8px;
+    text-align: center;
+    transition-property: all;
+    transition-duration: 0.3s;
+    /* transition-timing-function: ease-in;  */
+    transition-delay: 100ms;
+    
+    
+
+
+}
+div:hover{
+    /* background-color: red; */
+    color: red;
+    transform: translatey(-4px);
+    animation-name: colorAnime;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+div:active{
+    background-color: pink;
+}
+
+@keyframes colorAnime {
+    from{
+        background-color: rgb(3, 121, 160);
+    }
+    to{
+        background-color: rgb(3, 121, 160);
+    }
+    
+}
+@media(max-width: 300px){
+    div{
+        background-color: green;
+    }
+}
+@media(min-width: 300px) and (max-width: 400px){
+    div{
+        background-color: pink;
+    }
+}
+@media(min-width: 400px) and (max-width: 600px){
+    div{
+        background-color: red;
+    }
+}
+@media(min-width: 600px){
+    div{
+        background-color: white;
+    }
+}
+

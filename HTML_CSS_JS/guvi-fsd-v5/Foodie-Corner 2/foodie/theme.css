@@ -1,0 +1,27 @@
+@import "tailwindcss" source(none);
+@source "./index.html";
+
+/* 1. Define the shop colours once. */
+@theme {
+  --color-ivory: #EAE6DE;
+  --color-ocean: #226192;
+  --color-coral: #EF8557;
+  --color-ink: #11273B;
+}
+
+/* 2. Enable dark utilities when an ancestor has the dark class. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 4. Share styles across controls. */
+@layer components {
+  .action {
+    @apply rounded-full bg-ocean px-5 py-3 font-bold text-white
+      transition-colors hover:bg-ink dark:bg-coral dark:text-ink dark:hover:bg-white;
+  }
+  .chip {
+    @apply rounded-full border border-current px-4 py-2 font-semibold
+      aria-pressed:bg-ink aria-pressed:text-white dark:aria-pressed:bg-white dark:aria-pressed:text-ink;
+  }
+  button { @apply cursor-pointer; }
+  :focus-visible { @apply outline-4 outline-offset-4 outline-ocean dark:outline-coral; }
+}

@@ -1,0 +1,50 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    border-radius: 8px;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    /* --------------- Transitions ------------------- */
+    transition: all;
+    transition-duration: 0.5s;
+    /* transition-timing-function: ease-in;
+       transition-delay: 0s; */
+    /* transition: all 2s ease-in 0s; */
+    
+    
+}
+div:hover{
+
+    /* --------------- Animations ----------------------- */
+    /* animation-name: colorAnime;
+    animation-duration: 0.2s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite; */
+    /* animation: colorAnime 2s ease-in 0s infinite normal; */
+    
+    background-color: rgb(6, 163, 177);
+    color: white;
+    font-size: 17px;
+    transform: translatey(-4px);
+
+    /* rotate: y 90deg; */
+    /* transform: scale(1.2,1); */
+    /* transform:rotate(90deg); */
+    /* transform: skew(45deg); */
+
+}
+
+@keyframes colorAnime {
+    from{ 
+        background-color: aqua;
+        left: 0px;
+    }
+    to {
+        background-color: red;
+        left: 200px;
+    }
+}

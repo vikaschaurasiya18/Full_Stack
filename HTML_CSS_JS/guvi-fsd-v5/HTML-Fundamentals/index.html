@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Tech Workshop</title>
+  </head>
+  <body>
+    <header>
+      <h1>Campus Tech Workshop</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register">Register</a>
+      </nav>
+    </header>
+
+    <section id="schedule">
+      <h2>Workshop Schedule</h2>
+
+      <h3>What to bring</h3>
+
+      <ul>
+        <li>Laptop</li>
+        <li>Charger</li>
+        <li>Notebook and pen</li>
+      </ul>
+
+      <h3>How to join</h3>
+      <p>Follow the instructions to join the workshop.</p>
+      <ol>
+        <li>Fill in the registration form.</li>
+        <li>Arrive 10 minutes before the workshop starts.</li>
+      </ol>
+
+      <table>
+        <caption>
+          Saturday workshop timetable
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Activity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10:00 AM</td>
+            <td>Welcome and Introduction</td>
+          </tr>
+          <tr>
+            <td>10:30 AM</td>
+            <td>HTML basics</td>
+          </tr>
+          <tr>
+            <td>11:30 AM</td>
+            <td>Hands-on Coding Session</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <main>
+      <section>
+        <h2>About the Workshop</h2>
+        <p>
+          Join us for an exciting workshop where we explore the latest in
+          technology and innovation. This event is designed for students,
+          faculty, and tech enthusiasts who are eager to learn and collaborate.
+        </p>
+        <p>Build a web page in a <em>hands-on</em> session.</p>
+        <p><strong>Bring your laptop and charger.</strong></p>
+        <p>Save your work in a file names <code>index.html</code>.</p>
+      </section>
+    </main>
+
+    <section id="register">
+      <h2>Register for the Workshop</h2>
+      <form action="thankyou.html" method="get">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="session">Preferred Session:</label>
+        <select id="session" name="session">
+          <option value="morning">Morning Session</option>
+          <option value="afternoon">Afternoon Session</option>
+        </select>
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+
+    <section id="preview">
+      <h2>Workshop Preview</h2>
+      <p>Here's a sneak peek at what you'll learn in the workshop.</p>
+
+      <h3>Audio sample</h3>
+      <audio controls preload="none">
+        <source
+          src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+          type="audio/mpeg"
+        />
+
+        Your browser does not support the audio element.
+      </audio>
+
+      <h3>Video sample</h3>
+      <video controls preload="none" width="320" height="240">
+        <source
+          src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          type="video/mp4"
+        />
+        Your browser does not support the video tag.
+      </video>
+
+      <h3>Venue notice</h3>
+      <iframe
+        title="Campus Tech Workshop Venue"
+        width="320"
+        height="120"
+        srcdoc="<p><strong>Lab 2</strong> - First floor. Bring your college ID.</p>"
+      ></iframe>
+    </section>
+    <footer>
+      <p>&copy; 2026 Campus Tech Workshop. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

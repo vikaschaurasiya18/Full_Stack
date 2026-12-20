@@ -1,0 +1,51 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: steelblue;
+    padding: 10px;
+    color: white;
+    
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+}
+
+.links a{
+    color: white;
+    text-decoration: none;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 20px;
+    background-color: rgb(233, 233, 242);
+
+}
+.box{
+    background-color: steelblue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.featured{
+    background-color: orange;
+    grid-column: span 3;    
+}
+
+
+

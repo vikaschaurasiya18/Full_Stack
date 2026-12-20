@@ -1,0 +1,116 @@
+*{
+    margin: 0px;
+}
+body{
+    padding-top: 100px;
+}
+header{
+    position: fixed;
+    top: 0px;
+    background-color:#226192;
+    width: 100vw;
+    height: 80px;
+    padding-left: 10px;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: row;
+    color: white;
+}
+#logo{
+    padding-right: 450px;
+}
+#home{
+    padding-top: 10px;
+    text-decoration: none;
+    color: white;
+    margin-right: 200px;
+    padding-bottom: 0px;
+}
+#menu{
+    padding-top: 10px;
+    text-decoration: none;
+    color: white;
+    margin-right: 200px;
+    padding-bottom: 0px;
+}
+#contact{
+    padding-top: 10px;
+    text-decoration: none;
+    color: white;
+    margin-right: 200px;
+    padding-bottom: 0px;
+}
+#box1{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+#box2{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    border: 2px solid black;
+    display: inline-block;
+    
+}
+#box3{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border: 2px solid black;
+    display: inline-block;
+}
+#mycart{
+    position: fixed;
+    bottom: 120px;
+    top: 630px;
+    right: 70px;
+    background-color: #226192;
+    color:white;
+    height: 50px;
+    width: 100px;
+    border-radius: 13px;
+    text-align: center;
+    padding-top: 17px;
+    padding-right: 3px;
+    text-decoration: none;
+}
+footer{
+    position:relative;
+    bottom: 0px;
+    background-color: #226192;
+    width: 100vw;
+    height: 20px;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

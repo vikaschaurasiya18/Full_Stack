@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(.dark, .dark *));
+
+      @theme {
+        --color-primary: #226192;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100 dark:bg-gray-950 min-h-screen p-8">
+    <article
+      class="max-w-sm mx-auto bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6"
+    >
+      <div class="text-7xl text-center">🍕</div>
+
+      <h2 class="text-2xl font-bold mt-4 text-gray-900 dark:text-white">
+        Cheese Pizza
+      </h2>
+
+      <p class="mt-2 text-gray-600 dark:text-gray-300">
+        Freshly baked cheese pizza.
+      </p>
+
+      <p class="mt-4 font-bold text-xl text-blue-700 dark:text-blue-300">
+        ₹350
+      </p>
+
+      <button class="mt-4 bg-blue-700 text-white rounded-lg px-6 py-3">
+        Order Now
+      </button>
+    </article>
+  </body>
+</html>
