@@ -52,3 +52,17 @@ console.log("b =",b,"& ++b = ",++b); // Pre Increment
 b++; // Post increment
 console.log("b =",b);
 
+// Comparison Operators -----------------------
+console.log("a==b", a==b);  //false
+console.log("a!=b", a!=b);  // true
+let c = 5;
+let d = "5";
+console.log("c==d", c==d); //true
+console.log("c!=d", c!=d); //false
+console.log("c===d", c===d); //false
+console.log("c!==d", c!==d); //true
+console.log("c>d", c>d);  //false
+console.log("c<d", c<d);  //false
+console.log("c>=d", c>=d);  //true
+console.log("c<=d", c<=d);  //true
+ 
