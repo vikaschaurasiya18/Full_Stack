@@ -152,3 +152,128 @@ if(marks>=80 && marks<=100){
     alert("Enter the number between 0-100");
 } */
 
+// For Loop ----------------------------------
+/*
+for(let i =1; i<=5; i++){
+    console.log(i);
+} */
+
+//sum of n numbers -----------
+/* let n = prompt("Enter n");
+let sum = 0;
+for(let i = 1; i<=n; i++){
+    sum+=i;
+}
+console.log("Sum of 1 to ",n,"numbers is: ", sum);
+*/
+
+// While loop -------------------------
+/*
+let i = 1;
+while(i<=5){
+    console.log(i);
+    i++;
+} */
+
+// Do While loop ---------------------------------
+/*
+let i = 1;
+do{
+    console.log(i);
+    i++
+}while(i<=5)
+*/
+
+// for-of loop -----------------------------
+/*
+let str = "ApnaCollege";
+let size = 0;
+for(let i of str){ // Iterator --> Characters
+    console.log(i);
+    size++;
+}
+console.log("Size of String =",size);
+*/
+
+// for-in loop ------------------------------
+
+for(let i in student){
+    console.log(i,":",student[i] );
+}
+
+// Print even numbers from 0 to 100 -----
+console.log("All even numbers between 0-10")
+for(let i = 0; i<=10; i++){
+    if(i % 2 === 0){
+        console.log(i);
+    }
+}
+
+for(let i =0; i<=10; i+=2){
+    console.log(i);
+}
+
+// Game with the Number guesing -----
+/* 
+let gameNumber = 25;
+ let guess;
+ do{
+    guess = Number(prompt("Guess the Number"));
+    if(guess==gameNumber){
+        alert("Congrats!!! You Guessed the right Number!!!")
+    }
+ }while(guess!==gameNumber);
+*/
+
+// A Second Approach -----
+/*
+ let gameNum = 30;
+ let userNum = prompt("Guess the Number");
+ while(userNum!=gameNum){
+    userNum = prompt("You guessed wrong number. Guess again");
+ }
+ alert("Congrates!!!You guessed the right number");
+ */
+
+ let str = "ApnaCollege";
+ console.log(str[4]);  // char at position 4
+
+ // Template Literals ---------------------------
+ let specialString = `This is a template literate`;
+ console.log(specialString);
+
+ let obj = {
+    item : "pen",
+    price : 10, 
+ }
+ let output = `The cost of the ${obj.item} is ${obj.price} rupees.`;
+ console.log(output);
+
+ // Line Break and tab space -----------------
+ let str1 = "Apna College";
+ console.log(str1);
+ str1 = "Apna\nCollege"; // Sends College to the next line
+ console.log(str1);
+ str1 = "Apna\tCollege"; // Adds a tab Space between both words
+ console.log(str1);
+ console.log(`Length of str1 is ${str1.length}`); // \n or \t is considered as a single char in the string even though it is made up of two elements \ and n
+
+// String Methods -------------------------------------
+let str2 = "ApnaCollege ";
+console.log(str2);
+console.log(`The uppercase of str2 is: ${str2.toUpperCase()}`); // Gives upperCase
+console.log(`The lowercase of str2 is: ${str2.toLowerCase()}`); // Gives lowerCase
+console.log(`The trim of str2 is: ${str2.trim()}`); // Removes the extra spaces from front and back
+let str3 = "0123456789"
+console.log(`The slice of str3 from 2-6 is: ${str3.slice(2,7)}`); // Returns the slice of the string
+console.log(`The concatanation of str2 and str3 ${str2.concat(str3)}`); // adds the strings
+let str4 = "Hellow";
+console.log(`Replacing He with Pi in str4: ${str4.replace("He","Pi")} `); // Finds and Replace the characters
+console.log(`To get char at index 3 in str2: ${str2.charAt(3)}`);
+
+
+// Practice Question Getting Full Name and giving the username with lowercase and string length
+let fullName = prompt("Enter your Full Name");
+let user = fullName.replaceAll(" ","").toLowerCase();
+let username = "@" + user + user.length;
+console.log(username); 
