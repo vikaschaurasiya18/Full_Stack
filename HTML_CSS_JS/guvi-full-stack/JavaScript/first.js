@@ -363,3 +363,144 @@ console.log(`(b) Replaced Uber with Ola-- ${companies}`);
 companies.push("Amazon");
 console.log(`(c) Added Amazon at the end--${companies}`);
 
+// _____________________________ Chapter 5: Functions & Methods ____________________________________________________________
+
+function myFunction(msg){
+    console.log(msg);
+ }
+let msg = "welcome to JS World";
+myFunction(msg);
+
+function sum(n,m){
+   let total = n+m;
+   console.log(total);
+}
+sum(122,34784);
+
+function sum2(x,y){
+    let total = x+y;
+    return total;
+}
+let val1 = sum2(3,4); 
+console.log(val1);
+
+// Arrow Function ------------------
+let multArrow = (a,b) =>{
+    console.log(`a = ${a} & b = ${b}`);
+    console.log(`and the product of a,b is: ${a*b}`);
+//    return a*b;    //- Can return the value
+}
+multArrow(3,4);
+
+// Practice Question - Counting the vowels in a string --------------------
+
+function countVowel(string){
+    let arr = ["a","e","i","o","u"];
+    let count =0;
+    for(let char of string){
+        if(arr.includes(char.toLowerCase())){
+            count++
+        }
+    }
+    console.log(count);
+}
+countVowel("Apna College");
+
+// Practice Question - Create an arrow function for the above task --------------------
+
+const vowels = (string) => {
+    let arr = ["a","e","i","o","u"];
+    let count = 0;
+    for(let char of string){
+        if(arr.includes(char.toLowerCase())){
+            count++
+        }
+    }
+    return count;
+}
+
+let count = vowels("Tony Stark");
+console.log(count);
+
+// foreach Method -----------------------------------------------------
+// (also called Higher Order Funtions because it can function as a parameter or return a function)
+
+let arr1 = ["Pune", "Mumbai", "Delhi"];
+arr1.forEach((val, idx, arr1) => {  // runs like a loop and run for every index of the array arr[]
+    console.log(val.toUpperCase(), idx, arr1);
+});
+
+// Practice Question - using foreach print the square of a given array --------------
+
+let arr2 = [0,1,2,3,4,5,6,7,8,9];
+arr2.forEach((val, idx) => {
+    console.log(`${idx}^2 = ${val*val}`);
+});
+
+// A second Approach ---------------
+console.log("A Second Approach: ");
+let calSquare = (num, idx)=>{
+    console.log(`${idx}^2 = ${num*num}`);
+}
+arr2.forEach(calSquare);
+
+//
+
+// map method -------------------------------------
+
+let arr3 = [1,2,3,4,5,6,7,8,9];
+let newArray = arr3.map((val) => { // it can be used to create a newArray with the return value
+    return val*val;
+});
+console.log(newArray);
+
+// filter method -------------------------------
+let evenArray = arr3.filter((val) => {
+    return val%2===0;
+});
+console.log(evenArray);
+
+// reduce methods ------------------------------------
+let arr4 = [1,2,3,4,5];
+let output4 = arr4.reduce((result, curr) =>{ // reduces the elements and return a single element
+    return result+curr;
+});
+console.log(`The sum of all element of arr4 is ${output4}`);
+
+// Practice Question - Return the highest number ---------------------
+
+let arr5 = [5,3,6,8,4,9,1];
+let output5 = arr5.reduce((prev, curr) =>{
+    return prev > curr ? prev : curr;
+})
+console.log(`The highest in arr5 is ${output5}`);
+
+// Practice Question - filter the marks above 90 ------------------------------
+
+let stMarks = [87,67,98,56,97,93,91,35];
+let filteredMarks = stMarks.filter((val) => {
+  return val > 90;
+});
+
+console.log(`The marks above 90 is: ${filteredMarks}`);
+
+// Practice Question - take input and create an array from 1 to n then print the sum and multiply of all the elements
+/*
+let n = Number(prompt("Eneter a number"));
+let arr6 = [];
+
+for(let i =1; i <= n; i++){
+    arr6[i-1] = i;
+};
+// sum till n --
+let sum6 = arr6.reduce((result, curr) =>{
+    return result+curr;
+});
+console.log(`The sum of all the elements of arr6 is ${sum6}`);
+
+// multiply or factorial of n --
+let mult6 = arr6.reduce((result, curr) =>{
+    return result*curr;
+});
+console.log(`The Product of all the elements of arr6 is ${mult6}`);
+*/
