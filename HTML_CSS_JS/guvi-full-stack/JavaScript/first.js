@@ -1,3 +1,5 @@
+// _______________________ Chapter 1: Variables & Data Types _______________________________________________________
+
 const student = {
     fullName : "Rahul Kumar",
     age: 24,
@@ -33,6 +35,8 @@ const profile = {
 }
 console.log(profile["fullName"]);
 console.log(profile.userName);
+
+//______________________ Chapter 2: Operators and Conditional Statements ____________________________________________
 
 let a = 5;
 let b = 2;
@@ -152,6 +156,8 @@ if(marks>=80 && marks<=100){
     alert("Enter the number between 0-100");
 } */
 
+//___________________________________ Chapter 3: Loops & Strings _________________________________________________________
+
 // For Loop ----------------------------------
 /*
 for(let i =1; i<=5; i++){
@@ -264,16 +270,96 @@ console.log(str2);
 console.log(`The uppercase of str2 is: ${str2.toUpperCase()}`); // Gives upperCase
 console.log(`The lowercase of str2 is: ${str2.toLowerCase()}`); // Gives lowerCase
 console.log(`The trim of str2 is: ${str2.trim()}`); // Removes the extra spaces from front and back
-let str3 = "0123456789"
+let str3 = "0123456789";
 console.log(`The slice of str3 from 2-6 is: ${str3.slice(2,7)}`); // Returns the slice of the string
 console.log(`The concatanation of str2 and str3 ${str2.concat(str3)}`); // adds the strings
 let str4 = "Hellow";
 console.log(`Replacing He with Pi in str4: ${str4.replace("He","Pi")} `); // Finds and Replace the characters
-console.log(`To get char at index 3 in str2: ${str2.charAt(3)}`);
-
+console.log(`The char at index 3 in str2: ${str2.charAt(3)}`);
 
 // Practice Question Getting Full Name and giving the username with lowercase and string length
-let fullName = prompt("Enter your Full Name");
+/* let fullName = prompt("Enter your Full Name");
 let user = fullName.replaceAll(" ","").toLowerCase();
 let username = "@" + user + user.length;
 console.log(username); 
+*/
+
+//______________________________________ Chapter 4: Arrays in JavaScript __________________________________________________________
+
+let marks = [97,87,78,47,35];
+console.log(marks);
+
+marks[0] = 66;
+
+let heros = ["Tony", "Hulk", "Thor", "Spiderman"]
+for(let i = 0; i<heros.length; i++){
+    console.log(heros[i]);
+}
+
+for(let hero of heros){
+    console.log(hero);
+}
+// Practice Question - find out Average marks ------------
+let studentMarks = [85,97,44,37,76,60];
+let total = 0;
+for(let marks of studentMarks){
+    total += marks;
+}
+let average = total/studentMarks.length;
+console.log(`Average of marks: ${average}`);
+
+// Practice Question - Find the price after applying 10% offer -------------
+let prices = [250,645,300,900,50];
+console.log(prices);
+for(let i = 0; i<prices.length; i++){
+    prices[i] = prices[i]-prices[i]*0.10;
+}
+console.log(prices);
+// A second Approach ---------
+/*
+for(let i in prices){
+    prices[i] = prices[i]-prices[i]*0.10;
+}
+console.log(prices);
+*/
+
+// Array Methods ------------------------------------------------------------------
+
+let foodItems = ["potato", "apple", "litchi", "tomato"];
+foodItems.push("chips", "burger", "paneer"); // push adds elements at the end.
+console.log(foodItems);
+
+foodItems.pop(); // Deletes the last element of the array.
+console.log(foodItems);
+
+console.log(foodItems.toString()); // Converts arrays to strings but doesn't change the orginal array;
+
+let marvelHeros = ["Ironman", "Spiderman", "Thor"];
+marvelHeros.unshift("antman"); // Adds the element in the start of the array
+console.log(marvelHeros);
+
+let val = marvelHeros.shift(); // Deleted the first element of the array
+console.log(`deleted the "${val}" from marvelHeros and now the array has ${marvelHeros}`);
+
+let dcHeros = ["Superman", "Batman"];
+let finctionHeros = marvelHeros.concat(dcHeros, heros); // add the arrays element but do not affect the original arrays
+console.log(finctionHeros);
+
+console.log(finctionHeros.slice(1,5)); // Slice the array from given start to end index
+
+let array = [0,1,2,3,4,5,6,7,8,9]
+array.splice(2,2,101,102,103); // removes and add at the same time and the syntax is (strt,count,addNew,)
+console.log(array);
+array.splice(1,0,100); // can also add any elemnt at any position here 100 is added at index 1 and rest shifted right
+console.log(array);
+
+// Practice Question - Adding Replacing and Removing from an array --------------- 
+
+let companies = ["Bloomberg", "Microsoft", "Uber", "Google", "IBM", "Netflix"];
+companies.shift();
+console.log(`(a) Deleted the first company from companies-- ${companies}`);
+companies.splice(1,1,"Ola");
+console.log(`(b) Replaced Uber with Ola-- ${companies}`);
+companies.push("Amazon");
+console.log(`(c) Added Amazon at the end--${companies}`);
+
