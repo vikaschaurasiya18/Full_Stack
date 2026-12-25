@@ -509,11 +509,13 @@ console.log(`The Product of all the elements of arr6 is ${mult6}`);
 /*
 window is the parent object under which every tag element and document is there and window is created by the browser which can be accessed through console window or thorugh js file 
 */
+
 console.dir(window);
 console.dir(window.document);
 console.log(document.head);
 console.log(document.body);
 
+/*
 let heading = document.getElementById("heading1");
 console.dir(heading);
 
@@ -525,6 +527,8 @@ console.dir(para);
 
 let firstEl = document.querySelector("p"); // returns the first element no matter it is tag or class or id anything we can pass in this.
 console.dir(firstEl); 
+console.log(firstEl);
+console.log(firstEl.tagName); // Returns the Tag Name
 
 let allEL = document.querySelectorAll(".heading"); // returns all the class 
 console.dir(allEL);
@@ -532,3 +536,28 @@ console.dir(allEL);
 let id = document.querySelector("#heading1"); // returns the matching first id
 console.dir(id);
 
+console.log(document.body.firstChild); // return the first child
+
+/* DOM Nodes - whenever we create DOM Tree we get 3 types of Nodes:
+    1. Text Node
+    2. Comment Node
+    3. Element Node   -- We always work on element Node whenever working on DOM *
+/
+
+console.log(document.querySelector("div").children); // returns the children of div element
+*/
+
+let div = document.querySelector("div");
+console.dir(div);
+console.log(div.innerText);  // returns all the text of every tag of the parent tag
+console.log(div.innerHTML); // returns all the tags and the text inside them i.e it returns all the elements of the parent tag
+
+let heading  = document.querySelector("h1");
+heading.innerHTML = "<i>new Heading</i>"; // innerHtml changes the heading and also adds style to it
+heading.innerText = "NEW HEADING"; // innerText is used when only inner text needs to change
+
+let ulHeading = document.querySelector(".ulHeading");
+ulHeading.innerHTML = "<b><u><i>Fruits</i></u></b>";
+
+let jsHeading = document.querySelector("h2");
+console.log(jsHeading.textContent); // Gives the content even if the content visibility is hidden
