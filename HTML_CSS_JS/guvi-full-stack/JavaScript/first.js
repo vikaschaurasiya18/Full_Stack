@@ -504,3 +504,31 @@ let mult6 = arr6.reduce((result, curr) =>{
 });
 console.log(`The Product of all the elements of arr6 is ${mult6}`);
 */
+
+// __________________________________Chapter 6: DOM - Document Object Model __________________________________________________________________
+/*
+window is the parent object under which every tag element and document is there and window is created by the browser which can be accessed through console window or thorugh js file 
+*/
+console.dir(window);
+console.dir(window.document);
+console.log(document.head);
+console.log(document.body);
+
+let heading = document.getElementById("heading1");
+console.dir(heading);
+
+let headings = document.getElementsByClassName("heading");
+console.dir(headings);
+
+let para = document.getElementsByTagName("p");
+console.dir(para);
+
+let firstEl = document.querySelector("p"); // returns the first element no matter it is tag or class or id anything we can pass in this.
+console.dir(firstEl); 
+
+let allEL = document.querySelectorAll(".heading"); // returns all the class 
+console.dir(allEL);
+
+let id = document.querySelector("#heading1"); // returns the matching first id
+console.dir(id);
+
