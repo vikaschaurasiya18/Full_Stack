@@ -505,6 +505,7 @@ let mult6 = arr6.reduce((result, curr) =>{
 console.log(`The Product of all the elements of arr6 is ${mult6}`);
 */
 
+console.log("Chapter 6: DOM - Documnet Object Model ");
 // __________________________________Chapter 6: DOM - Document Object Model __________________________________________________________________
 /*
 window is the parent object under which every tag element and document is there and window is created by the browser which can be accessed through console window or thorugh js file 
@@ -561,3 +562,31 @@ ulHeading.innerHTML = "<b><u><i>Fruits</i></u></b>";
 
 let jsHeading = document.querySelector("h2");
 console.log(jsHeading.textContent); // Gives the content even if the content visibility is hidden
+
+let heading2 = document.querySelector(".heading2");
+console.log(heading2.getAttribute(heading2)); // returns the attribute of the class or tag or id
+heading2.setAttribute("class", "newHeading"); // changes the name of the attribute
+
+let box = document.querySelectorAll(".box");
+console.log(box);
+let index = 1;
+for(i of box){
+    i.innerText=`Mybox ${index}`;
+    i.style.backgroundColor = "purple";
+    i.style.color = "white";
+    index++;
+}
+
+let newBtn = document.createElement("button");
+newBtn.innerText = "Click me!";
+newBtn.setAttribute("class","hover1");
+console.log(newBtn);
+
+let container = document.querySelector(".container");
+container.append(newBtn);
+
+let p = document.createElement("div");
+p.setAttribute("class","boxHeading");
+p.innerHTML = "<b><u>These are the boxes:</u></b>";
+p.style.textTransform = "uppercase";
+container.prepend(p);
